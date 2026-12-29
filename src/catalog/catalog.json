@@ -1,0 +1,2667 @@
+{
+  "schemaVersion": 1,
+  "source": "https://analogobsession.com",
+  "lastUpdated": "2026-12-28",
+  "plugins": [
+    {
+      "id": "ahead",
+      "name": "AHEAD",
+      "category": "Other",
+      "descriptionKey": "plugins.ahead.description",
+      "downloads": {
+        "mac": {
+          "url": "https://analogobsession.com/wp-content/uploads/2024/07/AHEAD_1.0.pkg",
+          "type": "pkg",
+          "formats": [
+            "AU",
+            "VST3",
+            "AAX"
+          ]
+        },
+        "windows": {
+          "url": "https://analogobsession.com/wp-content/uploads/2024/07/AHEAD_1.0.zip",
+          "type": "zip",
+          "formats": [
+            "VST3",
+            "AAX"
+          ]
+        },
+        "linux": null
+      },
+      "detect": {
+        "au": "AHEAD.component",
+        "vst3": "AHEAD.vst3",
+        "aax": "AHEAD.aaxplugin"
+      }
+    },
+    {
+      "id": "amper",
+      "name": "AMPER",
+      "category": "Other",
+      "descriptionKey": "plugins.amper.description",
+      "downloads": {
+        "mac": {
+          "url": "https://analogobsession.com/wp-content/uploads/2021/12/AMPER_2.0.pkg",
+          "type": "pkg",
+          "formats": [
+            "AU",
+            "VST3",
+            "AAX"
+          ]
+        },
+        "windows": {
+          "url": "https://analogobsession.com/wp-content/uploads/2021/12/AMPER_2.0.zip",
+          "type": "zip",
+          "formats": [
+            "VST3",
+            "AAX"
+          ]
+        },
+        "linux": null
+      },
+      "detect": {
+        "au": "AMPER.component",
+        "vst3": "AMPER.vst3",
+        "aax": "AMPER.aaxplugin"
+      }
+    },
+    {
+      "id": "atone",
+      "name": "ATONE",
+      "category": "Channel Strip",
+      "descriptionKey": "plugins.atone.description",
+      "downloads": {
+        "mac": {
+          "url": "https://analogobsession.com/wp-content/uploads/2024/04/ATONE_1.0.pkg",
+          "type": "pkg",
+          "formats": [
+            "AU",
+            "VST3",
+            "AAX"
+          ]
+        },
+        "windows": {
+          "url": "https://analogobsession.com/wp-content/uploads/2024/04/ATONE_1.0.zip",
+          "type": "zip",
+          "formats": [
+            "VST3",
+            "AAX"
+          ]
+        },
+        "linux": null
+      },
+      "detect": {
+        "au": "ATONE.component",
+        "vst3": "ATONE.vst3",
+        "aax": "ATONE.aaxplugin"
+      },
+      "image": "https://analogobsession.com/wp-content/uploads/2024/04/ATONE.png"
+    },
+    {
+      "id": "attractor",
+      "name": "ATTRACTOR",
+      "category": "Dynamic Processing",
+      "descriptionKey": "plugins.attractor.description",
+      "downloads": {
+        "mac": {
+          "url": "https://analogobsession.com/wp-content/uploads/2025/02/ATTRACTOR_1.0.pkg",
+          "type": "pkg",
+          "formats": [
+            "AU",
+            "VST3",
+            "AAX"
+          ]
+        },
+        "windows": {
+          "url": "https://analogobsession.com/wp-content/uploads/2025/02/ATTRACTOR_1.0.zip",
+          "type": "zip",
+          "formats": [
+            "VST3",
+            "AAX"
+          ]
+        },
+        "linux": null
+      },
+      "detect": {
+        "au": "ATTRACTOR.component",
+        "vst3": "ATTRACTOR.vst3",
+        "aax": "ATTRACTOR.aaxplugin"
+      },
+      "image": "https://analogobsession.com/wp-content/uploads/2025/02/ATTRACTOR.png"
+    },
+    {
+      "id": "blackshow",
+      "name": "BlackShow",
+      "category": "Other",
+      "descriptionKey": "plugins.blackshow.description",
+      "downloads": {
+        "mac": {
+          "url": "https://analogobsession.com/wp-content/uploads/2021/08/BlackShow_2.0.pkg",
+          "type": "pkg",
+          "formats": [
+            "AU",
+            "VST3",
+            "AAX"
+          ]
+        },
+        "windows": {
+          "url": "https://analogobsession.com/wp-content/uploads/2021/08/BlackShow_2.0.zip",
+          "type": "zip",
+          "formats": [
+            "VST3",
+            "AAX"
+          ]
+        },
+        "linux": null
+      },
+      "detect": {
+        "au": "BlackShow.component",
+        "vst3": "BlackShow.vst3",
+        "aax": "BlackShow.aaxplugin"
+      }
+    },
+    {
+      "id": "blackvibe",
+      "name": "BlackVibe",
+      "category": "Other",
+      "descriptionKey": "plugins.blackvibe.description",
+      "downloads": {
+        "mac": {
+          "url": "https://analogobsession.com/wp-content/uploads/2022/08/BlackVibe_2.0.pkg",
+          "type": "pkg",
+          "formats": [
+            "AU",
+            "VST3",
+            "AAX"
+          ]
+        },
+        "windows": {
+          "url": "https://analogobsession.com/wp-content/uploads/2022/08/BlackVibe_2.0.zip",
+          "type": "zip",
+          "formats": [
+            "VST3",
+            "AAX"
+          ]
+        },
+        "linux": null
+      },
+      "detect": {
+        "au": "BlackVibe.component",
+        "vst3": "BlackVibe.vst3",
+        "aax": "BlackVibe.aaxplugin"
+      }
+    },
+    {
+      "id": "blendeq",
+      "name": "BLENDEQ",
+      "category": "Equalization",
+      "descriptionKey": "plugins.blendeq.description",
+      "downloads": {
+        "mac": {
+          "url": "https://analogobsession.com/wp-content/uploads/2023/05/BLENDEQ_2.0.pkg",
+          "type": "pkg",
+          "formats": [
+            "AU",
+            "VST3",
+            "AAX"
+          ]
+        },
+        "windows": {
+          "url": "https://analogobsession.com/wp-content/uploads/2023/05/BLENDEQ_2.0.zip",
+          "type": "zip",
+          "formats": [
+            "VST3",
+            "AAX"
+          ]
+        },
+        "linux": null
+      },
+      "detect": {
+        "au": "BLENDEQ.component",
+        "vst3": "BLENDEQ.vst3",
+        "aax": "BLENDEQ.aaxplugin"
+      },
+      "image": "https://analogobsession.com/wp-content/uploads/2023/05/BLENDEQ.png"
+    },
+    {
+      "id": "britchannel",
+      "name": "BritChannel",
+      "category": "Equalization",
+      "descriptionKey": "plugins.britchannel.description",
+      "downloads": {
+        "mac": {
+          "url": "https://analogobsession.com/wp-content/uploads/2023/03/BritChannel_7.0.pkg",
+          "type": "pkg",
+          "formats": [
+            "AU",
+            "VST3",
+            "AAX"
+          ]
+        },
+        "windows": {
+          "url": "https://analogobsession.com/wp-content/uploads/2023/03/BritChannel_7.0.zip",
+          "type": "zip",
+          "formats": [
+            "VST3",
+            "AAX"
+          ]
+        },
+        "linux": null
+      },
+      "detect": {
+        "au": "BritChannel.component",
+        "vst3": "BritChannel.vst3",
+        "aax": "BritChannel.aaxplugin"
+      },
+      "image": "https://analogobsession.com/wp-content/uploads/2023/04/BritChannel.png"
+    },
+    {
+      "id": "britpre",
+      "name": "BritPre",
+      "category": "Color / Preamp / Saturation",
+      "descriptionKey": "plugins.britpre.description",
+      "downloads": {
+        "mac": {
+          "url": "https://analogobsession.com/wp-content/uploads/2023/03/BritPre_2.0.pkg",
+          "type": "pkg",
+          "formats": [
+            "AU",
+            "VST3",
+            "AAX"
+          ]
+        },
+        "windows": {
+          "url": "https://analogobsession.com/wp-content/uploads/2023/03/BritPre_2.0.zip",
+          "type": "zip",
+          "formats": [
+            "VST3",
+            "AAX"
+          ]
+        },
+        "linux": null
+      },
+      "detect": {
+        "au": "BritPre.component",
+        "vst3": "BritPre.vst3",
+        "aax": "BritPre.aaxplugin"
+      },
+      "image": "https://analogobsession.com/wp-content/uploads/2023/04/BritPre.png"
+    },
+    {
+      "id": "britpressor",
+      "name": "Britpressor",
+      "category": "Dynamic Processing",
+      "descriptionKey": "plugins.britpressor.description",
+      "downloads": {
+        "mac": {
+          "url": "https://analogobsession.com/wp-content/uploads/2023/03/Britpressor_3.0.pkg",
+          "type": "pkg",
+          "formats": [
+            "AU",
+            "VST3",
+            "AAX"
+          ]
+        },
+        "windows": {
+          "url": "https://analogobsession.com/wp-content/uploads/2023/03/Britpressor_3.0.zip",
+          "type": "zip",
+          "formats": [
+            "VST3",
+            "AAX"
+          ]
+        },
+        "linux": null
+      },
+      "detect": {
+        "au": "Britpressor.component",
+        "vst3": "Britpressor.vst3",
+        "aax": "Britpressor.aaxplugin"
+      },
+      "image": "https://analogobsession.com/wp-content/uploads/2023/04/Britpressor.png"
+    },
+    {
+      "id": "busterse",
+      "name": "BUSTERse",
+      "category": "Dynamic Processing",
+      "descriptionKey": "plugins.busterse.description",
+      "downloads": {
+        "mac": {
+          "url": "https://analogobsession.com/wp-content/uploads/2022/12/BUSTERse_7.0.pkg",
+          "type": "pkg",
+          "formats": [
+            "AU",
+            "VST3",
+            "AAX"
+          ]
+        },
+        "windows": {
+          "url": "https://analogobsession.com/wp-content/uploads/2022/12/BUSTERse_7.0.zip",
+          "type": "zip",
+          "formats": [
+            "VST3",
+            "AAX"
+          ]
+        },
+        "linux": null
+      },
+      "detect": {
+        "au": "BUSTERse.component",
+        "vst3": "BUSTERse.vst3",
+        "aax": "BUSTERse.aaxplugin"
+      },
+      "image": "https://analogobsession.com/wp-content/uploads/2023/04/BUSTERse.png"
+    },
+    {
+      "id": "bxq",
+      "name": "BXQ",
+      "category": "Equalization",
+      "descriptionKey": "plugins.bxq.description",
+      "downloads": {
+        "mac": {
+          "url": "https://analogobsession.com/wp-content/uploads/2023/05/BXQ_5.0.pkg",
+          "type": "pkg",
+          "formats": [
+            "AU",
+            "VST3",
+            "AAX"
+          ]
+        },
+        "windows": {
+          "url": "https://analogobsession.com/wp-content/uploads/2023/05/BXQ_5.0.zip",
+          "type": "zip",
+          "formats": [
+            "VST3",
+            "AAX"
+          ]
+        },
+        "linux": null
+      },
+      "detect": {
+        "au": "BXQ.component",
+        "vst3": "BXQ.vst3",
+        "aax": "BXQ.aaxplugin"
+      },
+      "image": "https://analogobsession.com/wp-content/uploads/2023/05/BXQ.png"
+    },
+    {
+      "id": "channev",
+      "name": "CHANNEV",
+      "category": "Other",
+      "descriptionKey": "plugins.channev.description",
+      "downloads": {
+        "mac": {
+          "url": "https://analogobsession.com/wp-content/uploads/2023/02/CHANNEV_2.0.pkg",
+          "type": "pkg",
+          "formats": [
+            "AU",
+            "VST3",
+            "AAX"
+          ]
+        },
+        "windows": {
+          "url": "https://analogobsession.com/wp-content/uploads/2023/02/CHANNEV_2.0.zip",
+          "type": "zip",
+          "formats": [
+            "VST3",
+            "AAX"
+          ]
+        },
+        "linux": null
+      },
+      "detect": {
+        "au": "CHANNEV.component",
+        "vst3": "CHANNEV.vst3",
+        "aax": "CHANNEV.aaxplugin"
+      }
+    },
+    {
+      "id": "chopa",
+      "name": "Chopa",
+      "category": "Other",
+      "descriptionKey": "plugins.chopa.description",
+      "downloads": {
+        "mac": {
+          "url": "https://analogobsession.com/wp-content/uploads/2022/06/Chopa_3.0.pkg",
+          "type": "pkg",
+          "formats": [
+            "AU",
+            "VST3",
+            "AAX"
+          ]
+        },
+        "windows": {
+          "url": "https://analogobsession.com/wp-content/uploads/2022/06/Chopa_3.0.zip",
+          "type": "zip",
+          "formats": [
+            "VST3",
+            "AAX"
+          ]
+        },
+        "linux": null
+      },
+      "detect": {
+        "au": "Chopa.component",
+        "vst3": "Chopa.vst3",
+        "aax": "Chopa.aaxplugin"
+      }
+    },
+    {
+      "id": "cite",
+      "name": "CITE",
+      "category": "Color / Preamp / Saturation",
+      "descriptionKey": "plugins.cite.description",
+      "downloads": {
+        "mac": {
+          "url": "https://analogobsession.com/wp-content/uploads/2026/09/CITE_2.1.pkg",
+          "type": "pkg",
+          "formats": [
+            "AU",
+            "VST3",
+            "AAX"
+          ]
+        },
+        "windows": {
+          "url": "https://analogobsession.com/wp-content/uploads/2026/09/CITE_2.1.zip",
+          "type": "zip",
+          "formats": [
+            "VST3",
+            "AAX"
+          ]
+        },
+        "linux": null
+      },
+      "detect": {
+        "au": "CITE.component",
+        "vst3": "CITE.vst3",
+        "aax": "CITE.aaxplugin"
+      },
+      "image": "https://analogobsession.com/wp-content/uploads/2024/05/CITE.png"
+    },
+    {
+      "id": "combox",
+      "name": "COMBOX",
+      "category": "Other",
+      "descriptionKey": "plugins.combox.description",
+      "downloads": {
+        "mac": {
+          "url": "https://analogobsession.com/wp-content/uploads/2023/09/COMBOX_6.0.pkg",
+          "type": "pkg",
+          "formats": [
+            "AU",
+            "VST3",
+            "AAX"
+          ]
+        },
+        "windows": {
+          "url": "https://analogobsession.com/wp-content/uploads/2023/09/COMBOX_6.0.zip",
+          "type": "zip",
+          "formats": [
+            "VST3",
+            "AAX"
+          ]
+        },
+        "linux": null
+      },
+      "detect": {
+        "au": "COMBOX.component",
+        "vst3": "COMBOX.vst3",
+        "aax": "COMBOX.aaxplugin"
+      }
+    },
+    {
+      "id": "comper",
+      "name": "COMPER",
+      "category": "Dynamic Processing",
+      "descriptionKey": "plugins.comper.description",
+      "downloads": {
+        "mac": {
+          "url": "https://analogobsession.com/wp-content/uploads/2022/11/COMPER_1.1.pkg",
+          "type": "pkg",
+          "formats": [
+            "AU",
+            "VST3",
+            "AAX"
+          ]
+        },
+        "windows": {
+          "url": "https://analogobsession.com/wp-content/uploads/2022/11/COMPER_1.1.zip",
+          "type": "zip",
+          "formats": [
+            "VST3",
+            "AAX"
+          ]
+        },
+        "linux": null
+      },
+      "detect": {
+        "au": "COMPER.component",
+        "vst3": "COMPER.vst3",
+        "aax": "COMPER.aaxplugin"
+      },
+      "image": "https://analogobsession.com/wp-content/uploads/2023/04/COMPER.png"
+    },
+    {
+      "id": "dbcomp",
+      "name": "dBComp",
+      "category": "Dynamic Processing",
+      "descriptionKey": "plugins.dbcomp.description",
+      "downloads": {
+        "mac": {
+          "url": "https://analogobsession.com/wp-content/uploads/2026/10/dBComp_3.0.pkg",
+          "type": "pkg",
+          "formats": [
+            "AU",
+            "VST3",
+            "AAX"
+          ]
+        },
+        "windows": {
+          "url": "https://analogobsession.com/wp-content/uploads/2026/10/dBComp_3.0.zip",
+          "type": "zip",
+          "formats": [
+            "VST3",
+            "AAX"
+          ]
+        },
+        "linux": null
+      },
+      "detect": {
+        "au": "dBComp.component",
+        "vst3": "dBComp.vst3",
+        "aax": "dBComp.aaxplugin"
+      },
+      "image": "https://analogobsession.com/wp-content/uploads/2023/04/dBComp.png"
+    },
+    {
+      "id": "dbridge",
+      "name": "DBridge",
+      "category": "Other",
+      "descriptionKey": "plugins.dbridge.description",
+      "downloads": {
+        "mac": {
+          "url": "https://analogobsession.com/wp-content/uploads/2026/12/DBridge_1.0.pkg",
+          "type": "pkg",
+          "formats": [
+            "AU",
+            "VST3",
+            "AAX"
+          ]
+        },
+        "windows": {
+          "url": "https://analogobsession.com/wp-content/uploads/2026/12/DBridge_1.0.zip",
+          "type": "zip",
+          "formats": [
+            "VST3",
+            "AAX"
+          ]
+        },
+        "linux": null
+      },
+      "detect": {
+        "au": "DBridge.component",
+        "vst3": "DBridge.vst3",
+        "aax": "DBridge.aaxplugin"
+      },
+      "image": "https://analogobsession.com/wp-content/uploads/2026/12/DBridge.png"
+    },
+    {
+      "id": "diodecrush",
+      "name": "DiodeCrush",
+      "category": "Dynamic Processing",
+      "descriptionKey": "plugins.diodecrush.description",
+      "downloads": {
+        "mac": {
+          "url": "https://analogobsession.com/wp-content/uploads/2026/10/DiodeCrush_1.0.pkg",
+          "type": "pkg",
+          "formats": [
+            "AU",
+            "VST3",
+            "AAX"
+          ]
+        },
+        "windows": {
+          "url": "https://analogobsession.com/wp-content/uploads/2026/10/DiodeCrush_1.0.zip",
+          "type": "zip",
+          "formats": [
+            "VST3",
+            "AAX"
+          ]
+        },
+        "linux": null
+      },
+      "detect": {
+        "au": "DiodeCrush.component",
+        "vst3": "DiodeCrush.vst3",
+        "aax": "DiodeCrush.aaxplugin"
+      },
+      "image": "https://analogobsession.com/wp-content/uploads/2026/10/DiodeCrush.png"
+    },
+    {
+      "id": "distox",
+      "name": "Distox",
+      "category": "Other",
+      "descriptionKey": "plugins.distox.description",
+      "downloads": {
+        "mac": {
+          "url": "https://analogobsession.com/wp-content/uploads/2021/08/Distox_4.0.pkg",
+          "type": "pkg",
+          "formats": [
+            "AU",
+            "VST3",
+            "AAX"
+          ]
+        },
+        "windows": {
+          "url": "https://analogobsession.com/wp-content/uploads/2021/08/Distox_4.0.zip",
+          "type": "zip",
+          "formats": [
+            "VST3",
+            "AAX"
+          ]
+        },
+        "linux": null
+      },
+      "detect": {
+        "au": "Distox.component",
+        "vst3": "Distox.vst3",
+        "aax": "Distox.aaxplugin"
+      }
+    },
+    {
+      "id": "drgate",
+      "name": "DrGate",
+      "category": "Dynamic Processing",
+      "descriptionKey": "plugins.drgate.description",
+      "downloads": {
+        "mac": {
+          "url": "https://analogobsession.com/wp-content/uploads/2024/11/DrGate_1.0.pkg",
+          "type": "pkg",
+          "formats": [
+            "AU",
+            "VST3",
+            "AAX"
+          ]
+        },
+        "windows": {
+          "url": "https://analogobsession.com/wp-content/uploads/2024/11/DrGate_1.0.zip",
+          "type": "zip",
+          "formats": [
+            "VST3",
+            "AAX"
+          ]
+        },
+        "linux": null
+      },
+      "detect": {
+        "au": "DrGate.component",
+        "vst3": "DrGate.vst3",
+        "aax": "DrGate.aaxplugin"
+      },
+      "image": "https://analogobsession.com/wp-content/uploads/2024/11/DrGate.png"
+    },
+    {
+      "id": "edcomp",
+      "name": "EDComp",
+      "category": "Dynamic Processing",
+      "descriptionKey": "plugins.edcomp.description",
+      "downloads": {
+        "mac": {
+          "url": "https://analogobsession.com/wp-content/uploads/2025/05/EDComp_1.0.pkg",
+          "type": "pkg",
+          "formats": [
+            "AU",
+            "VST3",
+            "AAX"
+          ]
+        },
+        "windows": {
+          "url": "https://analogobsession.com/wp-content/uploads/2025/05/EDComp_1.0.zip",
+          "type": "zip",
+          "formats": [
+            "VST3",
+            "AAX"
+          ]
+        },
+        "linux": null
+      },
+      "detect": {
+        "au": "EDComp.component",
+        "vst3": "EDComp.vst3",
+        "aax": "EDComp.aaxplugin"
+      },
+      "image": "https://analogobsession.com/wp-content/uploads/2025/05/EDComp.png"
+    },
+    {
+      "id": "eqprofiler",
+      "name": "EQProfiler",
+      "category": "Equalization",
+      "descriptionKey": "plugins.eqprofiler.description",
+      "downloads": {
+        "mac": {
+          "url": "https://analogobsession.com/wp-content/uploads/2026/10/EQProfiler_1.2.pkg",
+          "type": "pkg",
+          "formats": [
+            "AU",
+            "VST3",
+            "AAX"
+          ]
+        },
+        "windows": {
+          "url": "https://analogobsession.com/wp-content/uploads/2026/10/EQProfiler_1.2.zip",
+          "type": "zip",
+          "formats": [
+            "VST3",
+            "AAX"
+          ]
+        },
+        "linux": null
+      },
+      "detect": {
+        "au": "EQProfiler.component",
+        "vst3": "EQProfiler.vst3",
+        "aax": "EQProfiler.aaxplugin"
+      },
+      "image": "https://analogobsession.com/wp-content/uploads/2026/09/EQProfiler.png"
+    },
+    {
+      "id": "fetcb",
+      "name": "FetCB",
+      "category": "Dynamic Processing",
+      "descriptionKey": "plugins.fetcb.description",
+      "downloads": {
+        "mac": {
+          "url": "https://analogobsession.com/wp-content/uploads/2023/11/FetCB_1.0.pkg",
+          "type": "pkg",
+          "formats": [
+            "AU",
+            "VST3",
+            "AAX"
+          ]
+        },
+        "windows": {
+          "url": "https://analogobsession.com/wp-content/uploads/2023/11/FetCB_1.0.zip",
+          "type": "zip",
+          "formats": [
+            "VST3",
+            "AAX"
+          ]
+        },
+        "linux": null
+      },
+      "detect": {
+        "au": "FetCB.component",
+        "vst3": "FetCB.vst3",
+        "aax": "FetCB.aaxplugin"
+      },
+      "image": "https://analogobsession.com/wp-content/uploads/2023/11/FetCB.png"
+    },
+    {
+      "id": "fetdrive",
+      "name": "FetDrive",
+      "category": "Color / Preamp / Saturation",
+      "descriptionKey": "plugins.fetdrive.description",
+      "downloads": {
+        "mac": {
+          "url": "https://analogobsession.com/wp-content/uploads/2023/04/FetDrive_3.0.pkg",
+          "type": "pkg",
+          "formats": [
+            "AU",
+            "VST3",
+            "AAX"
+          ]
+        },
+        "windows": {
+          "url": "https://analogobsession.com/wp-content/uploads/2023/04/FetDrive_3.0.zip",
+          "type": "zip",
+          "formats": [
+            "VST3",
+            "AAX"
+          ]
+        },
+        "linux": null
+      },
+      "detect": {
+        "au": "FetDrive.component",
+        "vst3": "FetDrive.vst3",
+        "aax": "FetDrive.aaxplugin"
+      },
+      "image": "https://analogobsession.com/wp-content/uploads/2023/04/FetDrive.png"
+    },
+    {
+      "id": "fetish",
+      "name": "FETish",
+      "category": "Dynamic Processing",
+      "descriptionKey": "plugins.fetish.description",
+      "downloads": {
+        "mac": {
+          "url": "https://analogobsession.com/wp-content/uploads/2023/04/FETish_6.0.pkg",
+          "type": "pkg",
+          "formats": [
+            "AU",
+            "VST3",
+            "AAX"
+          ]
+        },
+        "windows": {
+          "url": "https://analogobsession.com/wp-content/uploads/2023/04/FETish_6.0.zip",
+          "type": "zip",
+          "formats": [
+            "VST3",
+            "AAX"
+          ]
+        },
+        "linux": null
+      },
+      "detect": {
+        "au": "FETish.component",
+        "vst3": "FETish.vst3",
+        "aax": "FETish.aaxplugin"
+      },
+      "image": "https://analogobsession.com/wp-content/uploads/2023/04/FETish.png"
+    },
+    {
+      "id": "fetsnap",
+      "name": "FetSnap",
+      "category": "Dynamic Processing",
+      "descriptionKey": "plugins.fetsnap.description",
+      "downloads": {
+        "mac": {
+          "url": "https://analogobsession.com/wp-content/uploads/2023/04/FetSnap_3.0.pkg",
+          "type": "pkg",
+          "formats": [
+            "AU",
+            "VST3",
+            "AAX"
+          ]
+        },
+        "windows": {
+          "url": "https://analogobsession.com/wp-content/uploads/2023/04/FetSnap_3.0.zip",
+          "type": "zip",
+          "formats": [
+            "VST3",
+            "AAX"
+          ]
+        },
+        "linux": null
+      },
+      "detect": {
+        "au": "FetSnap.component",
+        "vst3": "FetSnap.vst3",
+        "aax": "FetSnap.aaxplugin"
+      },
+      "image": "https://analogobsession.com/wp-content/uploads/2023/04/FetSnap.png"
+    },
+    {
+      "id": "fiver",
+      "name": "FIVER",
+      "category": "Equalization",
+      "descriptionKey": "plugins.fiver.description",
+      "downloads": {
+        "mac": {
+          "url": "https://analogobsession.com/wp-content/uploads/2026/01/FIVER_5.0.pkg",
+          "type": "pkg",
+          "formats": [
+            "AU",
+            "VST3",
+            "AAX"
+          ]
+        },
+        "windows": {
+          "url": "https://analogobsession.com/wp-content/uploads/2026/01/FIVER_5.0.zip",
+          "type": "zip",
+          "formats": [
+            "VST3",
+            "AAX"
+          ]
+        },
+        "linux": null
+      },
+      "detect": {
+        "au": "FIVER.component",
+        "vst3": "FIVER.vst3",
+        "aax": "FIVER.aaxplugin"
+      },
+      "image": "https://analogobsession.com/wp-content/uploads/2026/01/FIVER.png"
+    },
+    {
+      "id": "frank",
+      "name": "Frank",
+      "category": "Equalization",
+      "descriptionKey": "plugins.frank.description",
+      "downloads": {
+        "mac": {
+          "url": "https://analogobsession.com/wp-content/uploads/2023/05/Frank_3.0.pkg",
+          "type": "pkg",
+          "formats": [
+            "AU",
+            "VST3",
+            "AAX"
+          ]
+        },
+        "windows": {
+          "url": "https://analogobsession.com/wp-content/uploads/2023/05/Frank_3.0.zip",
+          "type": "zip",
+          "formats": [
+            "VST3",
+            "AAX"
+          ]
+        },
+        "linux": null
+      },
+      "detect": {
+        "au": "Frank.component",
+        "vst3": "Frank.vst3",
+        "aax": "Frank.aaxplugin"
+      },
+      "image": "https://analogobsession.com/wp-content/uploads/2023/05/Frank.png"
+    },
+    {
+      "id": "frankcs",
+      "name": "FrankCS",
+      "category": "Channel Strip",
+      "descriptionKey": "plugins.frankcs.description",
+      "downloads": {
+        "mac": {
+          "url": "https://analogobsession.com/wp-content/uploads/2023/05/FrankCS_2.0.pkg",
+          "type": "pkg",
+          "formats": [
+            "AU",
+            "VST3",
+            "AAX"
+          ]
+        },
+        "windows": {
+          "url": "https://analogobsession.com/wp-content/uploads/2023/05/FrankCS_2.0.zip",
+          "type": "zip",
+          "formats": [
+            "VST3",
+            "AAX"
+          ]
+        },
+        "linux": null
+      },
+      "detect": {
+        "au": "FrankCS.component",
+        "vst3": "FrankCS.vst3",
+        "aax": "FrankCS.aaxplugin"
+      },
+      "image": "https://analogobsession.com/wp-content/uploads/2023/05/FrankCS.png"
+    },
+    {
+      "id": "g395a",
+      "name": "G395a",
+      "category": "Equalization",
+      "descriptionKey": "plugins.g395a.description",
+      "downloads": {
+        "mac": {
+          "url": "https://analogobsession.com/wp-content/uploads/2021/04/G395a_1.1.pkg",
+          "type": "pkg",
+          "formats": [
+            "AU",
+            "VST3",
+            "AAX"
+          ]
+        },
+        "windows": {
+          "url": "https://analogobsession.com/wp-content/uploads/2023/05/G395a_2.0.zip",
+          "type": "zip",
+          "formats": [
+            "VST3",
+            "AAX"
+          ]
+        },
+        "linux": null
+      },
+      "detect": {
+        "au": "G395a.component",
+        "vst3": "G395a.vst3",
+        "aax": "G395a.aaxplugin"
+      },
+      "image": "https://analogobsession.com/wp-content/uploads/2023/05/G395a.png"
+    },
+    {
+      "id": "gggga",
+      "name": "GGGGa",
+      "category": "Other",
+      "descriptionKey": "plugins.gggga.description",
+      "downloads": {
+        "mac": {
+          "url": "https://analogobsession.com/wp-content/uploads/2023/05/GGGGa_2.0.pkg",
+          "type": "pkg",
+          "formats": [
+            "AU",
+            "VST3",
+            "AAX"
+          ]
+        },
+        "windows": null,
+        "linux": null
+      },
+      "detect": {
+        "au": "GGGGa.component",
+        "vst3": "GGGGa.vst3",
+        "aax": "GGGGa.aaxplugin"
+      }
+    },
+    {
+      "id": "graphack",
+      "name": "GrapHack",
+      "category": "Equalization",
+      "descriptionKey": "plugins.graphack.description",
+      "downloads": {
+        "mac": {
+          "url": "https://analogobsession.com/wp-content/uploads/2023/04/GrapHack_1.1.pkg",
+          "type": "pkg",
+          "formats": [
+            "AU",
+            "VST3",
+            "AAX"
+          ]
+        },
+        "windows": {
+          "url": "https://analogobsession.com/wp-content/uploads/2023/04/GrapHack_1.1.zip",
+          "type": "zip",
+          "formats": [
+            "VST3",
+            "AAX"
+          ]
+        },
+        "linux": null
+      },
+      "detect": {
+        "au": "GrapHack.component",
+        "vst3": "GrapHack.vst3",
+        "aax": "GrapHack.aaxplugin"
+      },
+      "image": "https://analogobsession.com/wp-content/uploads/2023/04/GrapHack.png"
+    },
+    {
+      "id": "harqules",
+      "name": "Harqules",
+      "category": "Equalization",
+      "descriptionKey": "plugins.harqules.description",
+      "downloads": {
+        "mac": {
+          "url": "https://analogobsession.com/wp-content/uploads/2023/05/Harqules_5.0.pkg",
+          "type": "pkg",
+          "formats": [
+            "AU",
+            "VST3",
+            "AAX"
+          ]
+        },
+        "windows": {
+          "url": "https://analogobsession.com/wp-content/uploads/2023/05/Harqules_5.0.zip",
+          "type": "zip",
+          "formats": [
+            "VST3",
+            "AAX"
+          ]
+        },
+        "linux": null
+      },
+      "detect": {
+        "au": "Harqules.component",
+        "vst3": "Harqules.vst3",
+        "aax": "Harqules.aaxplugin"
+      },
+      "image": "https://analogobsession.com/wp-content/uploads/2023/05/Harqules.png"
+    },
+    {
+      "id": "hlqse",
+      "name": "HLQSE",
+      "category": "Equalization",
+      "descriptionKey": "plugins.hlqse.description",
+      "downloads": {
+        "mac": {
+          "url": "https://analogobsession.com/wp-content/uploads/2023/05/HLQSE_5.0.pkg",
+          "type": "pkg",
+          "formats": [
+            "AU",
+            "VST3",
+            "AAX"
+          ]
+        },
+        "windows": {
+          "url": "https://analogobsession.com/wp-content/uploads/2023/05/HLQSE_5.0.zip",
+          "type": "zip",
+          "formats": [
+            "VST3",
+            "AAX"
+          ]
+        },
+        "linux": null
+      },
+      "detect": {
+        "au": "HLQSE.component",
+        "vst3": "HLQSE.vst3",
+        "aax": "HLQSE.aaxplugin"
+      },
+      "image": "https://analogobsession.com/wp-content/uploads/2023/05/HLQSE.png"
+    },
+    {
+      "id": "indeq",
+      "name": "INDEQ",
+      "category": "Equalization",
+      "descriptionKey": "plugins.indeq.description",
+      "downloads": {
+        "mac": {
+          "url": "https://analogobsession.com/wp-content/uploads/2025/08/INDEQ_1.0.pkg",
+          "type": "pkg",
+          "formats": [
+            "AU",
+            "VST3",
+            "AAX"
+          ]
+        },
+        "windows": {
+          "url": "https://analogobsession.com/wp-content/uploads/2025/08/INDEQ_1.0.zip",
+          "type": "zip",
+          "formats": [
+            "VST3",
+            "AAX"
+          ]
+        },
+        "linux": null
+      },
+      "detect": {
+        "au": "INDEQ.component",
+        "vst3": "INDEQ.vst3",
+        "aax": "INDEQ.aaxplugin"
+      },
+      "image": "https://analogobsession.com/wp-content/uploads/2025/08/INDEQ.png"
+    },
+    {
+      "id": "jamp",
+      "name": "JAMP",
+      "category": "Other",
+      "descriptionKey": "plugins.jamp.description",
+      "downloads": {
+        "mac": {
+          "url": "https://analogobsession.com/wp-content/uploads/2021/07/JAMP_2.0.pkg",
+          "type": "pkg",
+          "formats": [
+            "AU",
+            "VST3",
+            "AAX"
+          ]
+        },
+        "windows": {
+          "url": "https://analogobsession.com/wp-content/uploads/2021/07/JAMP_2.0.zip",
+          "type": "zip",
+          "formats": [
+            "VST3",
+            "AAX"
+          ]
+        },
+        "linux": null
+      },
+      "detect": {
+        "au": "JAMP.component",
+        "vst3": "JAMP.vst3",
+        "aax": "JAMP.aaxplugin"
+      }
+    },
+    {
+      "id": "kabin",
+      "name": "KABIN",
+      "category": "Other",
+      "descriptionKey": "plugins.kabin.description",
+      "downloads": {
+        "mac": {
+          "url": "https://analogobsession.com/wp-content/uploads/2024/08/KABIN_3.0.pkg",
+          "type": "pkg",
+          "formats": [
+            "AU",
+            "VST3",
+            "AAX"
+          ]
+        },
+        "windows": {
+          "url": "https://analogobsession.com/wp-content/uploads/2024/08/KABIN_3.0.zip",
+          "type": "zip",
+          "formats": [
+            "VST3",
+            "AAX"
+          ]
+        },
+        "linux": null
+      },
+      "detect": {
+        "au": "KABIN.component",
+        "vst3": "KABIN.vst3",
+        "aax": "KABIN.aaxplugin"
+      }
+    },
+    {
+      "id": "kolin",
+      "name": "Kolin",
+      "category": "Dynamic Processing",
+      "descriptionKey": "plugins.kolin.description",
+      "downloads": {
+        "mac": {
+          "url": "https://analogobsession.com/wp-content/uploads/2023/02/Kolin_5.1.pkg",
+          "type": "pkg",
+          "formats": [
+            "AU",
+            "VST3",
+            "AAX"
+          ]
+        },
+        "windows": {
+          "url": "https://analogobsession.com/wp-content/uploads/2023/02/Kolin_5.1.zip",
+          "type": "zip",
+          "formats": [
+            "VST3",
+            "AAX"
+          ]
+        },
+        "linux": null
+      },
+      "detect": {
+        "au": "Kolin.component",
+        "vst3": "Kolin.vst3",
+        "aax": "Kolin.aaxplugin"
+      },
+      "image": "https://analogobsession.com/wp-content/uploads/2023/04/Kolin.png"
+    },
+    {
+      "id": "kolinmb",
+      "name": "KolinMB",
+      "category": "Dynamic Processing",
+      "descriptionKey": "plugins.kolinmb.description",
+      "downloads": {
+        "mac": {
+          "url": "https://analogobsession.com/wp-content/uploads/2023/06/KolinMB_1.0.pkg",
+          "type": "pkg",
+          "formats": [
+            "AU",
+            "VST3",
+            "AAX"
+          ]
+        },
+        "windows": {
+          "url": "https://analogobsession.com/wp-content/uploads/2023/06/KolinMB_1.0.zip",
+          "type": "zip",
+          "formats": [
+            "VST3",
+            "AAX"
+          ]
+        },
+        "linux": null
+      },
+      "detect": {
+        "au": "KolinMB.component",
+        "vst3": "KolinMB.vst3",
+        "aax": "KolinMB.aaxplugin"
+      },
+      "image": "https://analogobsession.com/wp-content/uploads/2023/06/KolinMB.png"
+    },
+    {
+      "id": "konsol",
+      "name": "KONSOL",
+      "category": "Other",
+      "descriptionKey": "plugins.konsol.description",
+      "downloads": {
+        "mac": {
+          "url": "https://analogobsession.com/wp-content/uploads/2021/02/KONSOL_3.0.pkg",
+          "type": "pkg",
+          "formats": [
+            "AU",
+            "VST3",
+            "AAX"
+          ]
+        },
+        "windows": {
+          "url": "https://analogobsession.com/wp-content/uploads/2021/02/KONSOL_3.0.zip",
+          "type": "zip",
+          "formats": [
+            "VST3",
+            "AAX"
+          ]
+        },
+        "linux": null
+      },
+      "detect": {
+        "au": "KONSOL.component",
+        "vst3": "KONSOL.vst3",
+        "aax": "KONSOL.aaxplugin"
+      }
+    },
+    {
+      "id": "laea",
+      "name": "LAEA",
+      "category": "Dynamic Processing",
+      "descriptionKey": "plugins.laea.description",
+      "downloads": {
+        "mac": {
+          "url": "https://analogobsession.com/wp-content/uploads/2026/03/LAEA_1.2.pkg",
+          "type": "pkg",
+          "formats": [
+            "AU",
+            "VST3",
+            "AAX"
+          ]
+        },
+        "windows": {
+          "url": "https://analogobsession.com/wp-content/uploads/2026/03/LAEA_1.2.zip",
+          "type": "zip",
+          "formats": [
+            "VST3",
+            "AAX"
+          ]
+        },
+        "linux": null
+      },
+      "detect": {
+        "au": "LAEA.component",
+        "vst3": "LAEA.vst3",
+        "aax": "LAEA.aaxplugin"
+      },
+      "image": "https://analogobsession.com/wp-content/uploads/2026/03/LAEA.png"
+    },
+    {
+      "id": "lala",
+      "name": "LALA",
+      "category": "Dynamic Processing",
+      "descriptionKey": "plugins.lala.description",
+      "downloads": {
+        "mac": {
+          "url": "https://analogobsession.com/wp-content/uploads/2023/01/LALA_3.1.pkg",
+          "type": "pkg",
+          "formats": [
+            "AU",
+            "VST3",
+            "AAX"
+          ]
+        },
+        "windows": {
+          "url": "https://analogobsession.com/wp-content/uploads/2023/01/LALA_3.1.zip",
+          "type": "zip",
+          "formats": [
+            "VST3",
+            "AAX"
+          ]
+        },
+        "linux": null
+      },
+      "detect": {
+        "au": "LALA.component",
+        "vst3": "LALA.vst3",
+        "aax": "LALA.aaxplugin"
+      },
+      "image": "https://analogobsession.com/wp-content/uploads/2023/04/LALA.png"
+    },
+    {
+      "id": "loades",
+      "name": "LOADES",
+      "category": "Dynamic Processing",
+      "descriptionKey": "plugins.loades.description",
+      "downloads": {
+        "mac": {
+          "url": "https://analogobsession.com/wp-content/uploads/2024/09/LOADES_2.0.pkg",
+          "type": "pkg",
+          "formats": [
+            "AU",
+            "VST3",
+            "AAX"
+          ]
+        },
+        "windows": {
+          "url": "https://analogobsession.com/wp-content/uploads/2024/09/LOADES_2.0.zip",
+          "type": "zip",
+          "formats": [
+            "VST3",
+            "AAX"
+          ]
+        },
+        "linux": null
+      },
+      "detect": {
+        "au": "LOADES.component",
+        "vst3": "LOADES.vst3",
+        "aax": "LOADES.aaxplugin"
+      },
+      "image": "https://analogobsession.com/wp-content/uploads/2024/09/LOADES.png"
+    },
+    {
+      "id": "lovend",
+      "name": "LOVEND",
+      "category": "Color / Preamp / Saturation",
+      "descriptionKey": "plugins.lovend.description",
+      "downloads": {
+        "mac": {
+          "url": "https://analogobsession.com/wp-content/uploads/2026/06/LOVEND_3.0.pkg",
+          "type": "pkg",
+          "formats": [
+            "AU",
+            "VST3",
+            "AAX"
+          ]
+        },
+        "windows": {
+          "url": "https://analogobsession.com/wp-content/uploads/2026/06/LOVEND_3.0.zip",
+          "type": "zip",
+          "formats": [
+            "VST3",
+            "AAX"
+          ]
+        },
+        "linux": null
+      },
+      "detect": {
+        "au": "LOVEND.component",
+        "vst3": "LOVEND.vst3",
+        "aax": "LOVEND.aaxplugin"
+      },
+      "image": "https://analogobsession.com/wp-content/uploads/2026/06/LOVEND.png"
+    },
+    {
+      "id": "mastertone",
+      "name": "MasterTone",
+      "category": "Equalization",
+      "descriptionKey": "plugins.mastertone.description",
+      "downloads": {
+        "mac": {
+          "url": "https://analogobsession.com/wp-content/uploads/2026/11/MasterTone_1.1.pkg",
+          "type": "pkg",
+          "formats": [
+            "AU",
+            "VST3",
+            "AAX"
+          ]
+        },
+        "windows": {
+          "url": "https://analogobsession.com/wp-content/uploads/2026/11/MasterTone_1.1.zip",
+          "type": "zip",
+          "formats": [
+            "VST3",
+            "AAX"
+          ]
+        },
+        "linux": null
+      },
+      "detect": {
+        "au": "MasterTone.component",
+        "vst3": "MasterTone.vst3",
+        "aax": "MasterTone.aaxplugin"
+      },
+      "image": "https://analogobsession.com/wp-content/uploads/2026/11/MasterTone.png"
+    },
+    {
+      "id": "maxbax",
+      "name": "MAXBAX",
+      "category": "Equalization",
+      "descriptionKey": "plugins.maxbax.description",
+      "downloads": {
+        "mac": {
+          "url": "https://analogobsession.com/wp-content/uploads/2023/12/MAXBAX_2.0.pkg",
+          "type": "pkg",
+          "formats": [
+            "AU",
+            "VST3",
+            "AAX"
+          ]
+        },
+        "windows": {
+          "url": "https://analogobsession.com/wp-content/uploads/2023/12/MAXBAX_2.0.zip",
+          "type": "zip",
+          "formats": [
+            "VST3",
+            "AAX"
+          ]
+        },
+        "linux": null
+      },
+      "detect": {
+        "au": "MAXBAX.component",
+        "vst3": "MAXBAX.vst3",
+        "aax": "MAXBAX.aaxplugin"
+      },
+      "image": "https://analogobsession.com/wp-content/uploads/2023/12/MAXBAX.png"
+    },
+    {
+      "id": "merica",
+      "name": "MERICA",
+      "category": "Other",
+      "descriptionKey": "plugins.merica.description",
+      "downloads": {
+        "mac": {
+          "url": "https://analogobsession.com/wp-content/uploads/2023/09/MERICA_4.0.pkg",
+          "type": "pkg",
+          "formats": [
+            "AU",
+            "VST3",
+            "AAX"
+          ]
+        },
+        "windows": {
+          "url": "https://analogobsession.com/wp-content/uploads/2023/09/MERICA_4.0.zip",
+          "type": "zip",
+          "formats": [
+            "VST3",
+            "AAX"
+          ]
+        },
+        "linux": null
+      },
+      "detect": {
+        "au": "MERICA.component",
+        "vst3": "MERICA.vst3",
+        "aax": "MERICA.aaxplugin"
+      },
+      "image": "https://analogobsession.com/wp-content/uploads/2023/09/AMERICAN_BUNDLE-1.png"
+    },
+    {
+      "id": "midboss",
+      "name": "MidBoss",
+      "category": "Color / Preamp / Saturation",
+      "descriptionKey": "plugins.midboss.description",
+      "downloads": {
+        "mac": {
+          "url": "https://analogobsession.com/wp-content/uploads/2025/10/MidBoss_1.0.pkg",
+          "type": "pkg",
+          "formats": [
+            "AU",
+            "VST3",
+            "AAX"
+          ]
+        },
+        "windows": {
+          "url": "https://analogobsession.com/wp-content/uploads/2025/10/MidBoss_1.0.zip",
+          "type": "zip",
+          "formats": [
+            "VST3",
+            "AAX"
+          ]
+        },
+        "linux": null
+      },
+      "detect": {
+        "au": "MidBoss.component",
+        "vst3": "MidBoss.vst3",
+        "aax": "MidBoss.aaxplugin"
+      },
+      "image": "https://analogobsession.com/wp-content/uploads/2025/10/MidBoss.png"
+    },
+    {
+      "id": "moma",
+      "name": "MoMa",
+      "category": "Color / Preamp / Saturation",
+      "descriptionKey": "plugins.moma.description",
+      "downloads": {
+        "mac": {
+          "url": "https://analogobsession.com/wp-content/uploads/2026/08/MoMa_2.2.pkg",
+          "type": "pkg",
+          "formats": [
+            "AU",
+            "VST3",
+            "AAX"
+          ]
+        },
+        "windows": {
+          "url": "https://analogobsession.com/wp-content/uploads/2026/08/MoMa_2.2.zip",
+          "type": "zip",
+          "formats": [
+            "VST3",
+            "AAX"
+          ]
+        },
+        "linux": null
+      },
+      "detect": {
+        "au": "MoMa.component",
+        "vst3": "MoMa.vst3",
+        "aax": "MoMa.aaxplugin"
+      },
+      "image": "https://analogobsession.com/wp-content/uploads/2024/03/MoMa.png"
+    },
+    {
+      "id": "mpreq",
+      "name": "MPReq",
+      "category": "Equalization",
+      "descriptionKey": "plugins.mpreq.description",
+      "downloads": {
+        "mac": {
+          "url": "https://analogobsession.com/wp-content/uploads/2023/12/MPReq_5.0.pkg",
+          "type": "pkg",
+          "formats": [
+            "AU",
+            "VST3",
+            "AAX"
+          ]
+        },
+        "windows": {
+          "url": "https://analogobsession.com/wp-content/uploads/2023/12/MPReq_5.0.zip",
+          "type": "zip",
+          "formats": [
+            "VST3",
+            "AAX"
+          ]
+        },
+        "linux": null
+      },
+      "detect": {
+        "au": "MPReq.component",
+        "vst3": "MPReq.vst3",
+        "aax": "MPReq.aaxplugin"
+      },
+      "image": "https://analogobsession.com/wp-content/uploads/2023/12/MPReq.png"
+    },
+    {
+      "id": "muchild",
+      "name": "MuChild",
+      "category": "Dynamic Processing",
+      "descriptionKey": "plugins.muchild.description",
+      "downloads": {
+        "mac": {
+          "url": "https://analogobsession.com/wp-content/uploads/2026/05/MuChild_1.0.pkg",
+          "type": "pkg",
+          "formats": [
+            "AU",
+            "VST3",
+            "AAX"
+          ]
+        },
+        "windows": {
+          "url": "https://analogobsession.com/wp-content/uploads/2026/05/MuChild_1.0.zip",
+          "type": "zip",
+          "formats": [
+            "VST3",
+            "AAX"
+          ]
+        },
+        "linux": null
+      },
+      "detect": {
+        "au": "MuChild.component",
+        "vst3": "MuChild.vst3",
+        "aax": "MuChild.aaxplugin"
+      },
+      "image": "https://analogobsession.com/wp-content/uploads/2026/05/MuChild.png"
+    },
+    {
+      "id": "mythpre",
+      "name": "MythPre",
+      "category": "Color / Preamp / Saturation",
+      "descriptionKey": "plugins.mythpre.description",
+      "downloads": {
+        "mac": {
+          "url": "https://analogobsession.com/wp-content/uploads/2025/04/MythPre_1.0.pkg",
+          "type": "pkg",
+          "formats": [
+            "AU",
+            "VST3",
+            "AAX"
+          ]
+        },
+        "windows": {
+          "url": "https://analogobsession.com/wp-content/uploads/2025/04/MythPre_1.0.zip",
+          "type": "zip",
+          "formats": [
+            "VST3",
+            "AAX"
+          ]
+        },
+        "linux": null
+      },
+      "detect": {
+        "au": "MythPre.component",
+        "vst3": "MythPre.vst3",
+        "aax": "MythPre.aaxplugin"
+      },
+      "image": "https://analogobsession.com/wp-content/uploads/2025/04/MythPre.png"
+    },
+    {
+      "id": "n492me",
+      "name": "N492ME",
+      "category": "Equalization",
+      "descriptionKey": "plugins.n492me.description",
+      "downloads": {
+        "mac": {
+          "url": "https://analogobsession.com/wp-content/uploads/2023/12/N492ME_7.0.pkg",
+          "type": "pkg",
+          "formats": [
+            "AU",
+            "VST3",
+            "AAX"
+          ]
+        },
+        "windows": {
+          "url": "https://analogobsession.com/wp-content/uploads/2023/12/N492ME_7.0.zip",
+          "type": "zip",
+          "formats": [
+            "VST3",
+            "AAX"
+          ]
+        },
+        "linux": null
+      },
+      "detect": {
+        "au": "N492ME.component",
+        "vst3": "N492ME.vst3",
+        "aax": "N492ME.aaxplugin"
+      },
+      "image": "https://analogobsession.com/wp-content/uploads/2023/12/N492ME.png"
+    },
+    {
+      "id": "oaq",
+      "name": "OAQ",
+      "category": "Equalization",
+      "descriptionKey": "plugins.oaq.description",
+      "downloads": {
+        "mac": {
+          "url": "https://analogobsession.com/wp-content/uploads/2023/12/OAQ_5.0.pkg",
+          "type": "pkg",
+          "formats": [
+            "AU",
+            "VST3",
+            "AAX"
+          ]
+        },
+        "windows": {
+          "url": "https://analogobsession.com/wp-content/uploads/2023/12/OAQ_5.0.zip",
+          "type": "zip",
+          "formats": [
+            "VST3",
+            "AAX"
+          ]
+        },
+        "linux": null
+      },
+      "detect": {
+        "au": "OAQ.component",
+        "vst3": "OAQ.vst3",
+        "aax": "OAQ.aaxplugin"
+      },
+      "image": "https://analogobsession.com/wp-content/uploads/2023/12/OAQ.png"
+    },
+    {
+      "id": "oss",
+      "name": "OSS",
+      "category": "Dynamic Processing",
+      "descriptionKey": "plugins.oss.description",
+      "downloads": {
+        "mac": {
+          "url": "https://analogobsession.com/wp-content/uploads/2022/12/OSS_6.0.pkg",
+          "type": "pkg",
+          "formats": [
+            "AU",
+            "VST3",
+            "AAX"
+          ]
+        },
+        "windows": {
+          "url": "https://analogobsession.com/wp-content/uploads/2022/12/OSS_6.0.zip",
+          "type": "zip",
+          "formats": [
+            "VST3",
+            "AAX"
+          ]
+        },
+        "linux": null
+      },
+      "detect": {
+        "au": "OSS.component",
+        "vst3": "OSS.vst3",
+        "aax": "OSS.aaxplugin"
+      },
+      "image": "https://analogobsession.com/wp-content/uploads/2023/04/OSS.png"
+    },
+    {
+      "id": "pedalz",
+      "name": "PEDALz",
+      "category": "Other",
+      "descriptionKey": "plugins.pedalz.description",
+      "downloads": {
+        "mac": {
+          "url": "https://analogobsession.com/wp-content/uploads/2024/08/PEDALz_2.0.pkg",
+          "type": "pkg",
+          "formats": [
+            "AU",
+            "VST3",
+            "AAX"
+          ]
+        },
+        "windows": {
+          "url": "https://analogobsession.com/wp-content/uploads/2024/08/PEDALz_2.0.zip",
+          "type": "zip",
+          "formats": [
+            "VST3",
+            "AAX"
+          ]
+        },
+        "linux": null
+      },
+      "detect": {
+        "au": "PEDALz.component",
+        "vst3": "PEDALz.vst3",
+        "aax": "PEDALz.aaxplugin"
+      }
+    },
+    {
+      "id": "poortec",
+      "name": "POORTEC",
+      "category": "Equalization",
+      "descriptionKey": "plugins.poortec.description",
+      "downloads": {
+        "mac": {
+          "url": "https://analogobsession.com/wp-content/uploads/2025/01/POORTEC_1.0.pkg",
+          "type": "pkg",
+          "formats": [
+            "AU",
+            "VST3",
+            "AAX"
+          ]
+        },
+        "windows": {
+          "url": "https://analogobsession.com/wp-content/uploads/2025/01/POORTEC_1.0.zip",
+          "type": "zip",
+          "formats": [
+            "VST3",
+            "AAX"
+          ]
+        },
+        "linux": null
+      },
+      "detect": {
+        "au": "POORTEC.component",
+        "vst3": "POORTEC.vst3",
+        "aax": "POORTEC.aaxplugin"
+      },
+      "image": "https://analogobsession.com/wp-content/uploads/2025/01/POORTEC.png"
+    },
+    {
+      "id": "prebox",
+      "name": "PreBOX",
+      "category": "Other",
+      "descriptionKey": "plugins.prebox.description",
+      "downloads": {
+        "mac": {
+          "url": "https://analogobsession.com/wp-content/uploads/2022/07/PreBOX_1.0.pkg",
+          "type": "pkg",
+          "formats": [
+            "AU",
+            "VST3",
+            "AAX"
+          ]
+        },
+        "windows": {
+          "url": "https://analogobsession.com/wp-content/uploads/2022/07/PreBOX_1.0.zip",
+          "type": "zip",
+          "formats": [
+            "VST3",
+            "AAX"
+          ]
+        },
+        "linux": null
+      },
+      "detect": {
+        "au": "PreBOX.component",
+        "vst3": "PreBOX.vst3",
+        "aax": "PreBOX.aaxplugin"
+      }
+    },
+    {
+      "id": "predd",
+      "name": "PREDD",
+      "category": "Other",
+      "descriptionKey": "plugins.predd.description",
+      "downloads": {
+        "mac": {
+          "url": "https://analogobsession.com/wp-content/uploads/2021/10/PREDD_1.0.pkg",
+          "type": "pkg",
+          "formats": [
+            "AU",
+            "VST3",
+            "AAX"
+          ]
+        },
+        "windows": {
+          "url": "https://analogobsession.com/wp-content/uploads/2021/10/PREDD_1.0.zip",
+          "type": "zip",
+          "formats": [
+            "VST3",
+            "AAX"
+          ]
+        },
+        "linux": null
+      },
+      "detect": {
+        "au": "PREDD.component",
+        "vst3": "PREDD.vst3",
+        "aax": "PREDD.aaxplugin"
+      }
+    },
+    {
+      "id": "rare",
+      "name": "Rare",
+      "category": "Other",
+      "descriptionKey": "plugins.rare.description",
+      "downloads": {
+        "mac": {
+          "url": "https://analogobsession.com/wp-content/uploads/2021/02/Rare_6.1.pkg",
+          "type": "pkg",
+          "formats": [
+            "AU",
+            "VST3",
+            "AAX"
+          ]
+        },
+        "windows": {
+          "url": "https://analogobsession.com/wp-content/uploads/2021/02/Rare_6.1.zip",
+          "type": "zip",
+          "formats": [
+            "VST3",
+            "AAX"
+          ]
+        },
+        "linux": null
+      },
+      "detect": {
+        "au": "Rare.component",
+        "vst3": "Rare.vst3",
+        "aax": "Rare.aaxplugin"
+      },
+      "image": "https://analogobsession.com/wp-content/uploads/2023/10/Rare_Bundle.png"
+    },
+    {
+      "id": "rarese",
+      "name": "RareSE",
+      "category": "Other",
+      "descriptionKey": "plugins.rarese.description",
+      "downloads": {
+        "mac": {
+          "url": "https://analogobsession.com/wp-content/uploads/2022/09/RareSE_5.0.pkg",
+          "type": "pkg",
+          "formats": [
+            "AU",
+            "VST3",
+            "AAX"
+          ]
+        },
+        "windows": {
+          "url": "https://analogobsession.com/wp-content/uploads/2022/09/RareSE_5.0.zip",
+          "type": "zip",
+          "formats": [
+            "VST3",
+            "AAX"
+          ]
+        },
+        "linux": null
+      },
+      "detect": {
+        "au": "RareSE.component",
+        "vst3": "RareSE.vst3",
+        "aax": "RareSE.aaxplugin"
+      }
+    },
+    {
+      "id": "razorclip",
+      "name": "RazorClip",
+      "category": "Color / Preamp / Saturation",
+      "descriptionKey": "plugins.razorclip.description",
+      "downloads": {
+        "mac": {
+          "url": "https://analogobsession.com/wp-content/uploads/2026/02/RazorClip_1.0.pkg",
+          "type": "pkg",
+          "formats": [
+            "AU",
+            "VST3",
+            "AAX"
+          ]
+        },
+        "windows": {
+          "url": "https://analogobsession.com/wp-content/uploads/2026/02/RazorClip_1.0.zip",
+          "type": "zip",
+          "formats": [
+            "VST3",
+            "AAX"
+          ]
+        },
+        "linux": null
+      },
+      "detect": {
+        "au": "RazorClip.component",
+        "vst3": "RazorClip.vst3",
+        "aax": "RazorClip.aaxplugin"
+      },
+      "image": "https://analogobsession.com/wp-content/uploads/2026/02/RazorClip.png"
+    },
+    {
+      "id": "realizer",
+      "name": "REALIZER",
+      "category": "Other",
+      "descriptionKey": "plugins.realizer.description",
+      "downloads": {
+        "mac": {
+          "url": "https://analogobsession.com/wp-content/uploads/2023/01/REALIZER_1.0.pkg",
+          "type": "pkg",
+          "formats": [
+            "AU",
+            "VST3",
+            "AAX"
+          ]
+        },
+        "windows": {
+          "url": "https://analogobsession.com/wp-content/uploads/2023/01/REALIZER_1.0.zip",
+          "type": "zip",
+          "formats": [
+            "VST3",
+            "AAX"
+          ]
+        },
+        "linux": null
+      },
+      "detect": {
+        "au": "REALIZER.component",
+        "vst3": "REALIZER.vst3",
+        "aax": "REALIZER.aaxplugin"
+      }
+    },
+    {
+      "id": "relife",
+      "name": "ReLife",
+      "category": "Color / Preamp / Saturation",
+      "descriptionKey": "plugins.relife.description",
+      "downloads": {
+        "mac": {
+          "url": "https://analogobsession.com/wp-content/uploads/2024/10/ReLife_2.0.pkg",
+          "type": "pkg",
+          "formats": [
+            "AU",
+            "VST3",
+            "AAX"
+          ]
+        },
+        "windows": {
+          "url": "https://analogobsession.com/wp-content/uploads/2024/10/ReLife_2.0.zip",
+          "type": "zip",
+          "formats": [
+            "VST3",
+            "AAX"
+          ]
+        },
+        "linux": null
+      },
+      "detect": {
+        "au": "ReLife.component",
+        "vst3": "ReLife.vst3",
+        "aax": "ReLife.aaxplugin"
+      },
+      "image": "https://analogobsession.com/wp-content/uploads/2024/10/ReLife.png"
+    },
+    {
+      "id": "room041",
+      "name": "Room041",
+      "category": "Other",
+      "descriptionKey": "plugins.room041.description",
+      "downloads": {
+        "mac": {
+          "url": "https://analogobsession.com/wp-content/uploads/2024/09/Room041_2.0.pkg",
+          "type": "pkg",
+          "formats": [
+            "AU",
+            "VST3",
+            "AAX"
+          ]
+        },
+        "windows": {
+          "url": "https://analogobsession.com/wp-content/uploads/2024/09/Room041_2.0.zip",
+          "type": "zip",
+          "formats": [
+            "VST3",
+            "AAX"
+          ]
+        },
+        "linux": null
+      },
+      "detect": {
+        "au": "Room041.component",
+        "vst3": "Room041.vst3",
+        "aax": "Room041.aaxplugin"
+      }
+    },
+    {
+      "id": "specomp",
+      "name": "SPECOMP",
+      "category": "Other",
+      "descriptionKey": "plugins.specomp.description",
+      "downloads": {
+        "mac": {
+          "url": "https://analogobsession.com/wp-content/uploads/2022/12/SPECOMP_2.0.pkg",
+          "type": "pkg",
+          "formats": [
+            "AU",
+            "VST3",
+            "AAX"
+          ]
+        },
+        "windows": {
+          "url": "https://analogobsession.com/wp-content/uploads/2022/12/SPECOMP_2.0.zip",
+          "type": "zip",
+          "formats": [
+            "VST3",
+            "AAX"
+          ]
+        },
+        "linux": null
+      },
+      "detect": {
+        "au": "SPECOMP.component",
+        "vst3": "SPECOMP.vst3",
+        "aax": "SPECOMP.aaxplugin"
+      }
+    },
+    {
+      "id": "ssq",
+      "name": "SSQ",
+      "category": "Equalization",
+      "descriptionKey": "plugins.ssq.description",
+      "downloads": {
+        "mac": {
+          "url": "https://analogobsession.com/wp-content/uploads/2023/12/SSQ_7.0.pkg",
+          "type": "pkg",
+          "formats": [
+            "AU",
+            "VST3",
+            "AAX"
+          ]
+        },
+        "windows": {
+          "url": "https://analogobsession.com/wp-content/uploads/2023/12/SSQ_7.0.zip",
+          "type": "zip",
+          "formats": [
+            "VST3",
+            "AAX"
+          ]
+        },
+        "linux": null
+      },
+      "detect": {
+        "au": "SSQ.component",
+        "vst3": "SSQ.vst3",
+        "aax": "SSQ.aaxplugin"
+      },
+      "image": "https://analogobsession.com/wp-content/uploads/2023/12/SSQ.png"
+    },
+    {
+      "id": "steq",
+      "name": "STEQ",
+      "category": "Equalization",
+      "descriptionKey": "plugins.steq.description",
+      "downloads": {
+        "mac": {
+          "url": "https://analogobsession.com/wp-content/uploads/2023/12/STEQ_4.0.pkg",
+          "type": "pkg",
+          "formats": [
+            "AU",
+            "VST3",
+            "AAX"
+          ]
+        },
+        "windows": {
+          "url": "https://analogobsession.com/wp-content/uploads/2023/12/STEQ_4.0.zip",
+          "type": "zip",
+          "formats": [
+            "VST3",
+            "AAX"
+          ]
+        },
+        "linux": null
+      },
+      "detect": {
+        "au": "STEQ.component",
+        "vst3": "STEQ.vst3",
+        "aax": "STEQ.aaxplugin"
+      },
+      "image": "https://analogobsession.com/wp-content/uploads/2023/12/STEQ.png"
+    },
+    {
+      "id": "sweetdrums",
+      "name": "SweetDrums",
+      "category": "Other",
+      "descriptionKey": "plugins.sweetdrums.description",
+      "downloads": {
+        "mac": {
+          "url": "https://analogobsession.com/wp-content/uploads/2021/11/SweetDrums_4.0.pkg",
+          "type": "pkg",
+          "formats": [
+            "AU",
+            "VST3",
+            "AAX"
+          ]
+        },
+        "windows": {
+          "url": "https://analogobsession.com/wp-content/uploads/2021/11/SweetDrums_4.0.zip",
+          "type": "zip",
+          "formats": [
+            "VST3",
+            "AAX"
+          ]
+        },
+        "linux": null
+      },
+      "detect": {
+        "au": "SweetDrums.component",
+        "vst3": "SweetDrums.vst3",
+        "aax": "SweetDrums.aaxplugin"
+      }
+    },
+    {
+      "id": "sweetvox",
+      "name": "SweetVox",
+      "category": "Other",
+      "descriptionKey": "plugins.sweetvox.description",
+      "downloads": {
+        "mac": {
+          "url": "https://analogobsession.com/wp-content/uploads/2021/11/SweetVox_4.0.pkg",
+          "type": "pkg",
+          "formats": [
+            "AU",
+            "VST3",
+            "AAX"
+          ]
+        },
+        "windows": {
+          "url": "https://analogobsession.com/wp-content/uploads/2021/11/SweetVox_4.0.zip",
+          "type": "zip",
+          "formats": [
+            "VST3",
+            "AAX"
+          ]
+        },
+        "linux": null
+      },
+      "detect": {
+        "au": "SweetVox.component",
+        "vst3": "SweetVox.vst3",
+        "aax": "SweetVox.aaxplugin"
+      }
+    },
+    {
+      "id": "thebus",
+      "name": "TheBus",
+      "category": "Dynamic Processing",
+      "descriptionKey": "plugins.thebus.description",
+      "downloads": {
+        "mac": {
+          "url": "https://analogobsession.com/wp-content/uploads/2026/07/TheBus_1.0.pkg",
+          "type": "pkg",
+          "formats": [
+            "AU",
+            "VST3",
+            "AAX"
+          ]
+        },
+        "windows": {
+          "url": "https://analogobsession.com/wp-content/uploads/2026/07/TheBus_1.0.zip",
+          "type": "zip",
+          "formats": [
+            "VST3",
+            "AAX"
+          ]
+        },
+        "linux": null
+      },
+      "detect": {
+        "au": "TheBus.component",
+        "vst3": "TheBus.vst3",
+        "aax": "TheBus.aaxplugin"
+      },
+      "image": "https://analogobsession.com/wp-content/uploads/2026/07/TheBus.png"
+    },
+    {
+      "id": "thedi",
+      "name": "THEDI",
+      "category": "Color / Preamp / Saturation",
+      "descriptionKey": "plugins.thedi.description",
+      "downloads": {
+        "mac": {
+          "url": "https://analogobsession.com/wp-content/uploads/2026/08/THEDI_1.0.pkg",
+          "type": "pkg",
+          "formats": [
+            "AU",
+            "VST3",
+            "AAX"
+          ]
+        },
+        "windows": {
+          "url": "https://analogobsession.com/wp-content/uploads/2026/08/THEDI_1.0.zip",
+          "type": "zip",
+          "formats": [
+            "VST3",
+            "AAX"
+          ]
+        },
+        "linux": null
+      },
+      "detect": {
+        "au": "THEDI.component",
+        "vst3": "THEDI.vst3",
+        "aax": "THEDI.aaxplugin"
+      },
+      "image": "https://analogobsession.com/wp-content/uploads/2026/08/THEDI.png"
+    },
+    {
+      "id": "themachine",
+      "name": "TheMachine",
+      "category": "Color / Preamp / Saturation",
+      "descriptionKey": "plugins.themachine.description",
+      "downloads": {
+        "mac": {
+          "url": "https://analogobsession.com/wp-content/uploads/2026/10/TheMachine_1.0.pkg",
+          "type": "pkg",
+          "formats": [
+            "AU",
+            "VST3",
+            "AAX"
+          ]
+        },
+        "windows": {
+          "url": "https://analogobsession.com/wp-content/uploads/2026/10/TheMachine_1.0.zip",
+          "type": "zip",
+          "formats": [
+            "VST3",
+            "AAX"
+          ]
+        },
+        "linux": null
+      },
+      "detect": {
+        "au": "TheMachine.component",
+        "vst3": "TheMachine.vst3",
+        "aax": "TheMachine.aaxplugin"
+      },
+      "image": "https://analogobsession.com/wp-content/uploads/2026/10/TheMachine.png"
+    },
+    {
+      "id": "tilta",
+      "name": "TILTA",
+      "category": "Equalization",
+      "descriptionKey": "plugins.tilta.description",
+      "downloads": {
+        "mac": {
+          "url": "https://analogobsession.com/wp-content/uploads/2023/12/TILTA_2.0.pkg",
+          "type": "pkg",
+          "formats": [
+            "AU",
+            "VST3",
+            "AAX"
+          ]
+        },
+        "windows": {
+          "url": "https://analogobsession.com/wp-content/uploads/2023/12/TILTA_2.0.zip",
+          "type": "zip",
+          "formats": [
+            "VST3",
+            "AAX"
+          ]
+        },
+        "linux": null
+      },
+      "detect": {
+        "au": "TILTA.component",
+        "vst3": "TILTA.vst3",
+        "aax": "TILTA.aaxplugin"
+      },
+      "image": "https://analogobsession.com/wp-content/uploads/2023/12/TILTA.png"
+    },
+    {
+      "id": "toneshaper",
+      "name": "ToneShaper",
+      "category": "Equalization",
+      "descriptionKey": "plugins.toneshaper.description",
+      "downloads": {
+        "mac": {
+          "url": "https://analogobsession.com/wp-content/uploads/2026/09/ToneShaper_1.0.pkg",
+          "type": "pkg",
+          "formats": [
+            "AU",
+            "VST3",
+            "AAX"
+          ]
+        },
+        "windows": {
+          "url": "https://analogobsession.com/wp-content/uploads/2026/09/ToneShaper_1.0.zip",
+          "type": "zip",
+          "formats": [
+            "VST3",
+            "AAX"
+          ]
+        },
+        "linux": null
+      },
+      "detect": {
+        "au": "ToneShaper.component",
+        "vst3": "ToneShaper.vst3",
+        "aax": "ToneShaper.aaxplugin"
+      },
+      "image": "https://analogobsession.com/wp-content/uploads/2026/09/ToneShaper.png"
+    },
+    {
+      "id": "trax",
+      "name": "TRAX",
+      "category": "Dynamic Processing",
+      "descriptionKey": "plugins.trax.description",
+      "downloads": {
+        "mac": {
+          "url": "https://analogobsession.com/wp-content/uploads/2024/02/TRAX_2.0.pkg",
+          "type": "pkg",
+          "formats": [
+            "AU",
+            "VST3",
+            "AAX"
+          ]
+        },
+        "windows": {
+          "url": "https://analogobsession.com/wp-content/uploads/2024/02/TRAX_2.0.zip",
+          "type": "zip",
+          "formats": [
+            "VST3",
+            "AAX"
+          ]
+        },
+        "linux": null
+      },
+      "detect": {
+        "au": "TRAX.component",
+        "vst3": "TRAX.vst3",
+        "aax": "TRAX.aaxplugin"
+      },
+      "image": "https://analogobsession.com/wp-content/uploads/2024/02/TRAX.png"
+    },
+    {
+      "id": "treq",
+      "name": "TREQ",
+      "category": "Equalization",
+      "descriptionKey": "plugins.treq.description",
+      "downloads": {
+        "mac": {
+          "url": "https://analogobsession.com/wp-content/uploads/2023/07/TREQ_6.0.pkg",
+          "type": "pkg",
+          "formats": [
+            "AU",
+            "VST3",
+            "AAX"
+          ]
+        },
+        "windows": {
+          "url": "https://analogobsession.com/wp-content/uploads/2023/07/TREQ_6.0.zip",
+          "type": "zip",
+          "formats": [
+            "VST3",
+            "AAX"
+          ]
+        },
+        "linux": null
+      },
+      "detect": {
+        "au": "TREQ.component",
+        "vst3": "TREQ.vst3",
+        "aax": "TREQ.aaxplugin"
+      },
+      "image": "https://analogobsession.com/wp-content/uploads/2023/07/TREQ.png"
+    },
+    {
+      "id": "tuba",
+      "name": "TUBA",
+      "category": "Color / Preamp / Saturation",
+      "descriptionKey": "plugins.tuba.description",
+      "downloads": {
+        "mac": {
+          "url": "https://analogobsession.com/wp-content/uploads/2023/02/TUBA_3.0.pkg",
+          "type": "pkg",
+          "formats": [
+            "AU",
+            "VST3",
+            "AAX"
+          ]
+        },
+        "windows": {
+          "url": "https://analogobsession.com/wp-content/uploads/2023/02/TUBA_3.0.zip",
+          "type": "zip",
+          "formats": [
+            "VST3",
+            "AAX"
+          ]
+        },
+        "linux": null
+      },
+      "detect": {
+        "au": "TUBA.component",
+        "vst3": "TUBA.vst3",
+        "aax": "TUBA.aaxplugin"
+      },
+      "image": "https://analogobsession.com/wp-content/uploads/2023/04/TUBA.png"
+    },
+    {
+      "id": "tupre",
+      "name": "TuPre",
+      "category": "Color / Preamp / Saturation",
+      "descriptionKey": "plugins.tupre.description",
+      "downloads": {
+        "mac": {
+          "url": "https://analogobsession.com/wp-content/uploads/2023/02/TuPRE_3.0.pkg",
+          "type": "pkg",
+          "formats": [
+            "AU",
+            "VST3",
+            "AAX"
+          ]
+        },
+        "windows": {
+          "url": "https://analogobsession.com/wp-content/uploads/2023/02/TuPRE_3.0.zip",
+          "type": "zip",
+          "formats": [
+            "VST3",
+            "AAX"
+          ]
+        },
+        "linux": null
+      },
+      "detect": {
+        "au": "TuPre.component",
+        "vst3": "TuPre.vst3",
+        "aax": "TuPre.aaxplugin"
+      },
+      "image": "https://analogobsession.com/wp-content/uploads/2023/04/TuPre.png"
+    },
+    {
+      "id": "ureq",
+      "name": "UREQ",
+      "category": "Equalization",
+      "descriptionKey": "plugins.ureq.description",
+      "downloads": {
+        "mac": {
+          "url": "https://analogobsession.com/wp-content/uploads/2023/08/UREQ_1.0.pkg",
+          "type": "pkg",
+          "formats": [
+            "AU",
+            "VST3",
+            "AAX"
+          ]
+        },
+        "windows": {
+          "url": "https://analogobsession.com/wp-content/uploads/2023/08/UREQ_1.0.zip",
+          "type": "zip",
+          "formats": [
+            "VST3",
+            "AAX"
+          ]
+        },
+        "linux": null
+      },
+      "detect": {
+        "au": "UREQ.component",
+        "vst3": "UREQ.vst3",
+        "aax": "UREQ.aaxplugin"
+      },
+      "image": "https://analogobsession.com/wp-content/uploads/2023/08/UREQ.png"
+    },
+    {
+      "id": "varimoon",
+      "name": "VariMoon",
+      "category": "Dynamic Processing",
+      "descriptionKey": "plugins.varimoon.description",
+      "downloads": {
+        "mac": {
+          "url": "https://analogobsession.com/wp-content/uploads/2022/12/VariMoon_6.0.pkg",
+          "type": "pkg",
+          "formats": [
+            "AU",
+            "VST3",
+            "AAX"
+          ]
+        },
+        "windows": {
+          "url": "https://analogobsession.com/wp-content/uploads/2022/12/VariMoon_6.0.zip",
+          "type": "zip",
+          "formats": [
+            "VST3",
+            "AAX"
+          ]
+        },
+        "linux": null
+      },
+      "detect": {
+        "au": "VariMoon.component",
+        "vst3": "VariMoon.vst3",
+        "aax": "VariMoon.aaxplugin"
+      },
+      "image": "https://analogobsession.com/wp-content/uploads/2023/04/VariMoon.png"
+    },
+    {
+      "id": "yala",
+      "name": "YALA",
+      "category": "Dynamic Processing",
+      "descriptionKey": "plugins.yala.description",
+      "downloads": {
+        "mac": {
+          "url": "https://analogobsession.com/wp-content/uploads/2022/12/YALA_6.0.pkg",
+          "type": "pkg",
+          "formats": [
+            "AU",
+            "VST3",
+            "AAX"
+          ]
+        },
+        "windows": {
+          "url": "https://analogobsession.com/wp-content/uploads/2022/12/YALA_6.0.zip",
+          "type": "zip",
+          "formats": [
+            "VST3",
+            "AAX"
+          ]
+        },
+        "linux": null
+      },
+      "detect": {
+        "au": "YALA.component",
+        "vst3": "YALA.vst3",
+        "aax": "YALA.aaxplugin"
+      },
+      "image": "https://analogobsession.com/wp-content/uploads/2023/04/YALA.png"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "default",
+  "description": "Minimale Capability (Spec §4/§11): nur core:default. Alle Datei-, Download- und Shell-Operationen laufen exclusively über eigene Rust-Commands (invoke) — Plugin-APIs (fs/http/shell) werden aus dem Frontend bewusst nicht freigegeben. Downloads erzwingen HTTPS + Allowlist analogobsession.com im Rust-Code.",
+  "windows": ["main"],
+  "permissions": ["core:default"]
+}

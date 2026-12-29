@@ -1,0 +1,347 @@
+{
+  "app": {
+    "title": "AO Installer",
+    "subtitle": "Installer for the free Analog Obsession plugins",
+    "loading": "Loading …",
+    "empty": "No plugins found.",
+    "error": "Error: {message}",
+    "retry": "Retry"
+  },
+  "header": {
+    "searchPlaceholder": "Search …",
+    "filter": {
+      "all": "All",
+      "installed": "Installed",
+      "notInstalled": "Not installed"
+    },
+    "settings": "Settings",
+    "silent": "Silent install",
+    "installSelected": "Install selected ({count})",
+    "uninstallSelected": "Uninstall selected ({count})",
+    "clearSelection": "Clear selection",
+    "selectAllVisible": "Select all visible",
+    "unselectAllVisible": "Unselect visible",
+    "invertSelection": "Invert selection",
+    "downloadSelected": "Download selected ({count})",
+    "selectedCount": "{count} selected"
+  },
+  "footer": {
+    "installedCount": "{installed} of {total} installed",
+    "lastScan": "Last scan: {time}",
+    "neverScanned": "never",
+    "rescan": "Rescan",
+    "openDownloads": "Open downloads folder",
+    "patreon": "Patreon",
+    "website": "analogobsession.com"
+  },
+  "status": {
+    "installed": "Installed",
+    "notInstalled": "Not installed"
+  },
+  "action": {
+    "install": "Install",
+    "uninstall": "Uninstall",
+    "retry": "Retry",
+    "editUrl": "Change download URL",
+    "save": "Save",
+    "cancel": "Cancel",
+    "removeOverride": "Remove override",
+    "openFolder": "Open in Finder: {path}"
+  },
+  "progress": {
+    "download": "Downloading …",
+    "extract": "Extracting …",
+    "copy": "Copying …",
+    "installer": "macOS installer opened – please click through the installer, a rescan happens automatically afterwards …",
+    "install": "Installing directly (silent) …",
+    "delete": "Deleting …"
+  },
+  "settings": {
+    "title": "Settings",
+    "language": "Language",
+    "silent": "Silent install",
+    "silentHint": "PKG files install directly without the Installer window. Only ONE admin prompt per install batch (e.g. “Install all” or “Install selected”) — can be confirmed with Touch ID on supported Macs. ZIPs install fully automatically.",
+    "urls": "Manual download URLs (override)",
+    "urlsHint": "Custom URL per plugin. Overrides take precedence over the catalog. HTTPS only. Third-party domains are loaded with a warning.",
+    "dirs": "Plugin folders",
+    "clearCache": "Clear download cache",
+    "cacheCleared": "Cache cleared.",
+    "close": "Close",
+    "noOverride": "No override set",
+    "openFolder": "open",
+    "dirsHint": "Newly installed plugins go into the “{subfolder}” subfolder."
+  },
+  "warn": {
+    "externalUrl": "Warning: third-party URL ({url}) – not from analogobsession.com!"
+  },
+  "batch": {
+    "done": "Done: {ok} succeeded, {failed} failed.",
+    "progress": "Batch: {done} of {total}",
+    "phase": {
+      "download": "Download",
+      "install": "Install",
+      "uninstall": "Uninstall"
+    }
+  },
+  "plugins": {
+    "ahead": {
+      "description": "Line amp with analog headroom."
+    },
+    "amper": {
+      "description": "Console-style amp / saturation."
+    },
+    "atone": {
+      "description": "A Channel Strip with A-Type EQ, Filters and 436 style Compressor!"
+    },
+    "attractor": {
+      "description": "Dynamic processor with transient manipulation!"
+    },
+    "blackshow": {
+      "description": "Console coloration in the “Black” style."
+    },
+    "blackvibe": {
+      "description": "Vintage console vibe."
+    },
+    "blendeq": {
+      "description": "“Dual-Circuit” analog modeling equalizer with “Blendable” bands."
+    },
+    "britchannel": {
+      "description": "Classic British Equalizer & Preamp with Line & Mic input!"
+    },
+    "britpre": {
+      "description": "Classic British Preamp with Filters!"
+    },
+    "britpressor": {
+      "description": "Classic British Compressor!"
+    },
+    "busterse": {
+      "description": "Classic console compressor with extra Filter and Transient sidechain options to dominate whole signal!"
+    },
+    "bxq": {
+      "description": "Baxandall EQ with Left/Right & Mid/Side processing"
+    },
+    "channev": {
+      "description": "Channel strip in classic British console style."
+    },
+    "chopa": {
+      "description": "Chopper / modulator effect."
+    },
+    "cite": {
+      "description": "Easy to use High Frequency Processor!"
+    },
+    "combox": {
+      "description": "Compressor in a box format."
+    },
+    "comper": {
+      "description": "“Multi-Mode”, “Serial Compression” with “Switchable” and “Blendable” circuits!"
+    },
+    "dbcomp": {
+      "description": "Great drum compressor / limiter for studio and live use!"
+    },
+    "dbridge": {
+      "description": "Diode-bridge compressor (bridge variant)."
+    },
+    "diodecrush": {
+      "description": "Not the most versatile compressor!"
+    },
+    "distox": {
+      "description": "Distortion / overdrive saturation."
+    },
+    "drgate": {
+      "description": "Drum Specific Gate Plug-in!"
+    },
+    "edcomp": {
+      "description": "Pre-emphasis and De-emphasis based compressor!"
+    },
+    "eqprofiler": {
+      "description": "Capture you hardware EQ!"
+    },
+    "fetcb": {
+      "description": "Forgotten Beast Alive!"
+    },
+    "fetdrive": {
+      "description": "Classic FET Compressor’s Saturation"
+    },
+    "fetish": {
+      "description": "Classic FET Compressor/Limiter with extra features!"
+    },
+    "fetsnap": {
+      "description": "Modified side-chain from classic FET Compressor to create transient designer!"
+    },
+    "fiver": {
+      "description": "Versatile five bands equalizer with low and high shelf filters and three bands with continuously variable bandwidth."
+    },
+    "frank": {
+      "description": "Ultimate analog equalizer is now better than ever!"
+    },
+    "frankcs": {
+      "description": "Better than ever with selectable preamp and compressor!"
+    },
+    "g395a": {
+      "description": "Early 70s discrete/Class A 3-Band EQ with selectable mid and fixed hi/lo frequencies."
+    },
+    "gggga": {
+      "description": "EQ in the style of the G series."
+    },
+    "graphack": {
+      "description": "Where Analog meets Digital!"
+    },
+    "harqules": {
+      "description": "Colorfully smooth eq with silky highs. Shape your sound as you want with smooth character."
+    },
+    "hlqse": {
+      "description": "Type 69 style eq with discrete bands. So, you can boost or cut bands at the same time!"
+    },
+    "indeq": {
+      "description": "Pure inductor based equalizer!"
+    },
+    "jamp": {
+      "description": "Amp simulation with tube character."
+    },
+    "kabin": {
+      "description": "Speaker / cab simulation."
+    },
+    "kolin": {
+      "description": "Vintage limiting amplifier with additional features like adjustable attack and release!"
+    },
+    "kolinmb": {
+      "description": "Vintage limiting amplifier Kolin is multi-band, now!"
+    },
+    "konsol": {
+      "description": "Console emulation for the summed sound."
+    },
+    "laea": {
+      "description": "Solid-State Optical Compressor!"
+    },
+    "lala": {
+      "description": "The go-to vocal compressor & standard in analog world!"
+    },
+    "loades": {
+      "description": "Smooth & powerful de-esser!"
+    },
+    "lovend": {
+      "description": "Harmonic – Bass Enhancer!"
+    },
+    "mastertone": {
+      "description": "Transformer balanced active baxandall eq!"
+    },
+    "maxbax": {
+      "description": "Fully passive Baxandall eq with extra Mid band!"
+    },
+    "merica": {
+      "description": "EQ in the style of American consoles."
+    },
+    "midboss": {
+      "description": "Rule the mids!"
+    },
+    "moma": {
+      "description": "Here is Mojo MAster plug-in ‘MoMa’!"
+    },
+    "mpreq": {
+      "description": "Vintage mic preamp & program eq from 1960s"
+    },
+    "muchild": {
+      "description": "Holy Grail Of Compressors!"
+    },
+    "mythpre": {
+      "description": "Low-End focused tube preamp!"
+    },
+    "n492me": {
+      "description": "4 Band Mastering Equalizer with High Pass Filter"
+    },
+    "oaq": {
+      "description": "Mastering degree Dual-Mono/Stereo/Mid-Side equalizer"
+    },
+    "oss": {
+      "description": "176 style compressor with improved sidechain section!"
+    },
+    "pedalz": {
+      "description": "Pedal-style effect."
+    },
+    "poortec": {
+      "description": "Not just another P*LT*C!"
+    },
+    "prebox": {
+      "description": "Preamp in a box format."
+    },
+    "predd": {
+      "description": "Preamp / drive stage."
+    },
+    "rare": {
+      "description": "Vintage program EQ in Pultec style."
+    },
+    "rarese": {
+      "description": "Stereo variant of the vintage program EQ."
+    },
+    "razorclip": {
+      "description": "Ideally analog modeled clipper!"
+    },
+    "realizer": {
+      "description": "Exciter / enhancer for more presence."
+    },
+    "relife": {
+      "description": "Your tracks deserve a second chance!"
+    },
+    "room041": {
+      "description": "Room processor in 041 style."
+    },
+    "specomp": {
+      "description": "Special compressor for special tasks."
+    },
+    "ssq": {
+      "description": "Famous console equalizer with 4x oversampling and more features!"
+    },
+    "steq": {
+      "description": "Small format console eq from well known tape machine brand"
+    },
+    "sweetdrums": {
+      "description": "Drum bus processor for punch and density."
+    },
+    "sweetvox": {
+      "description": "Vocal processor for lead and backing vocals."
+    },
+    "thebus": {
+      "description": "No clone, no variant!"
+    },
+    "thedi": {
+      "description": "Famous colored DI BOX in the box!"
+    },
+    "themachine": {
+      "description": "Tube driven tape machine!"
+    },
+    "tilta": {
+      "description": "Easy to use Tilt Equalizer! No need any other words!"
+    },
+    "toneshaper": {
+      "description": "Passive Tone Shaper!"
+    },
+    "trax": {
+      "description": "Easy to and versatile transient designer!"
+    },
+    "treq": {
+      "description": "T-Style Classic Four Band Equalizer!"
+    },
+    "tuba": {
+      "description": "Based on famous tube console. DIY version of original hardware with mods!"
+    },
+    "tupre": {
+      "description": "Tube line amp with custom passive program equalizer. Colorful and solid design for you!"
+    },
+    "ureq": {
+      "description": "U-Style Stripped Down Classic Equalizer!"
+    },
+    "varimoon": {
+      "description": "Famous 600 Style Vari-Mu Compressor/Limiter with extra features!"
+    },
+    "yala": {
+      "description": "Iconic Vari-Mu limiting amplifier with extra features!"
+    }
+  },
+  "creator": {
+    "title": "Analog Obsession — Credits & Support",
+    "body": "All rights to the plugins are reserved by the creator.\nCredits go to him.\n\nSupport Analog Obsession for his great work:",
+    "patreon": "Patreon — support Analog Obsession",
+    "website": "analogobsession.com — creator’s website",
+    "close": "Close"
+  }
+}
